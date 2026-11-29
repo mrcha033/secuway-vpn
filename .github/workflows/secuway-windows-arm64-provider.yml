@@ -41,7 +41,9 @@ jobs:
           toolset: 14.44
           # windows-11-arm has shipped Visual Studio 2026 (18.x) since 2026-09;
           # the pinned v14.44 ARM64 toolset is installed side by side.
-          vsversion: "18.0"
+          # msvc-dev-cmd's vswhere range stops at 18.9, so VS 18.10+ is found
+          # through its standard-location fallback: ...\Microsoft Visual Studio\18\.
+          vsversion: "18"
 
       - name: Build against OpenVPN's pinned OpenSSL and run native tests
         shell: pwsh
