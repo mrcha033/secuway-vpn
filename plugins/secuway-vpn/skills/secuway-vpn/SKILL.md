@@ -100,8 +100,12 @@ Windows so an arbitrary user-controlled profile cannot cross the Interactive
 Service privilege boundary.
 
 Keep the connection process attached unless the user's workflow explicitly
-requires a managed background service. On Windows, do not ask for per-connection
-elevation after setup; a prompt indicates a setup or service problem.
+requires a managed background service. Such a service may only reuse a `CACHED`
+profile on the host that enrolled it: it runs as the profile owner, never
+supplies or prompts for authentication factors, and stops at
+`NEEDS_ENROLLMENT` when the profile is missing, expired, or rejected. See
+`references/platforms.md`. On Windows, do not ask for per-connection elevation
+after setup; a prompt indicates a setup or service problem.
 
 ## Prove live access
 

@@ -105,11 +105,20 @@ For a remote macOS or Linux target, allocate a terminal explicitly:
 ssh -tt user@host 'secuway doctor && secuway status --json && secuway connect'
 ```
 
-Run this as the same target user who will own the cached profile. The command
-must remain attached through enrollment and tunnel startup. Do not replace it
-with `ssh host command </path/to/secrets`, a scheduler, a CI job, or an
-agent-controlled background launcher. On a remote Mac, require an available,
-unlocked login Keychain; otherwise stop before enrollment.
+Run this as the same target user who will own the cached profile. Enrollment
+must remain attached to that terminal until the CLI reports a cached profile.
+Do not replace enrollment with `ssh host command </path/to/secrets`, a
+scheduler, a CI job, or an agent-controlled background launcher. On a remote
+Mac, require an available, unlocked login Keychain; otherwise stop before
+enrollment.
+
+After that enrollment, a user-approved local supervisor on the same host may
+start and stop `secuway connect` from the cached, server-issued profile, for
+example an on-demand tunnel behind a remote-access gateway. The supervisor
+must run as the user that owns the cached profile, must not supply, relay, or
+prompt for any authentication factor, and must stop at `NEEDS_ENROLLMENT` when
+the profile is missing. Treat a gateway rejection or expired certificate as a
+new enrollment requirement, not as a reason to retry.
 
 The CLI obtains the gateway's current policy and prompts locally for only the
 required factors. Never ask the user to paste an ID, password, app OTP, OTP
