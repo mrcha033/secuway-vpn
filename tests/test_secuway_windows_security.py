@@ -137,7 +137,7 @@ def main() -> None:
     for pinned_input in (
         "sdk: 10.0.26100.0",
         "toolset: 14.44",
-        "vsversion: 2022",
+        'vsversion: "18.0"',
     ):
         assert pinned_input in arm64
         assert pinned_input in workflow_text["refresh-native-assets.yml"]
