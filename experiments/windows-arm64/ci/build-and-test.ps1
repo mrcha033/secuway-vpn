@@ -131,6 +131,7 @@ for ($attempt = 1; $attempt -le 3; $attempt++) {
         -S $ExperimentRoot `
         -B $CmakeBuild `
         -A ARM64 `
+        -T "v143,version=$ExpectedMsvcToolsVersion" `
         "-DCMAKE_TOOLCHAIN_FILE=$(Join-Path $VcpkgRoot 'scripts\buildsystems\vcpkg.cmake')" `
         '-DVCPKG_TARGET_TRIPLET=arm64-windows-secuway' `
         "-DVCPKG_OVERLAY_TRIPLETS=$(Join-Path $ExperimentRoot 'triplets')"

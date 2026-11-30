@@ -116,7 +116,7 @@ def main() -> None:
         ),
         "Microsoft Visual C++ static runtime (ARM64 build)": (
             "14.44.35207",
-            "vs2022-ga-proenterprise",
+            "vs2026-ga-pro-enterprise",
         ),
     }
     components = {
@@ -261,21 +261,21 @@ def main() -> None:
         "Microsoft Visual C++ static runtime (ARM64 build)"
     ]
     assert microsoft["license"] == (
-        "LicenseRef-Microsoft-Visual-Studio-Enterprise-2022"
+        "LicenseRef-Microsoft-Visual-Studio-Enterprise-2026"
     )
     assert microsoft["license_name"] == (
-        "Microsoft Visual Studio Enterprise 2022 Software License Terms"
+        "Microsoft Visual Studio Enterprise 2026 Software License Terms"
     )
     assert microsoft["source_url"] == (
         "https://visualstudio.microsoft.com/license-terms/"
-        "vs2022-ga-proenterprise/"
+        "vs2026-ga-pro-enterprise/"
     )
     assert microsoft["terms_url"] == (
-        "https://visualstudio.microsoft.com/wp-content/uploads/2021/11/"
-        "Visual-Studio-2022-Enterprise-Professional-License-EN.docx"
+        "https://visualstudio.microsoft.com/wp-content/uploads/2025/10/"
+        "Visual_Studio_2026-License-Enterprise_Professional_ENU.docx"
     )
     assert microsoft["redistribution_url"] == (
-        "https://learn.microsoft.com/en-us/visualstudio/releases/2022/"
+        "https://learn.microsoft.com/en-us/visualstudio/releases/2026/"
         "redistribution"
     )
     assert microsoft["crt_documentation_url"] == (
@@ -285,11 +285,11 @@ def main() -> None:
     assert microsoft["build_toolchain"] == {
         "name": "Microsoft Visual C++ v143",
         "github_runner": "windows-11-arm",
-        "github_runner_image_version": "20260719.114.1",
+        "github_runner_image_version": "20261123.225.2",
         "visual_studio_edition": "Enterprise",
-        "visual_studio_version": "17.14.36",
+        "visual_studio_version": "18.12.12412.261",
         "vctools_version": "14.44.35207",
-        "compiler_version": "19.44.35228.0",
+        "compiler_version": "19.44.35230.0",
         "linker_version": "14.44",
         "windows_sdk_version": "10.0.26100.0",
         "runtime_linkage": "/MT (static)",
@@ -310,15 +310,15 @@ def main() -> None:
     microsoft_terms = (
         LICENSES
         / "microsoft"
-        / "Visual-Studio-2022-Enterprise-Professional-License-EN.docx"
+        / "Visual_Studio_2026-License-Enterprise_Professional_ENU.docx"
     )
     assert sha256(microsoft_terms) == (
-        "9c0cd52b20db9d081854c75bd1b50c75514b8f8cb09c8cad15e89d90b97b5bf3"
+        "dd2ab92a7c2bb90dd509e16572707a34b13bc0bc09b9199d115f25594ac39053"
     )
     with zipfile.ZipFile(microsoft_terms) as archive:
         terms_xml = archive.read("word/document.xml")
     terms_text = "".join(ElementTree.fromstring(terms_xml).itertext())
-    assert "MICROSOFT VISUAL STUDIO ENTERPRISE 2022" in terms_text
+    assert "MICROSOFT VISUAL STUDIO ENTERPRISE 2026" in terms_text
     assert "DISTRIBUTABLE CODE" in terms_text
 
     required_text = {
@@ -349,9 +349,9 @@ def main() -> None:
         "Crypto++ 8.9.0",
         "GCC 12.2.0",
         "MinGW-w64 10.0.0",
-        "Visual Studio 2022 Enterprise `17.14.36`",
+        "Visual Studio 2026 Enterprise `18.12.12412.261`",
         "VCTools `14.44.35207`",
-        "MSVC `19.44.35228.0`",
+        "MSVC `19.44.35230.0`",
         "SDK `10.0.26100.0`",
         "`/MT`",
         "OpenVPN Community `2.7.5-I001`",
