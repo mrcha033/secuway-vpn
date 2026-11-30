@@ -37,11 +37,11 @@
     },
     "windows-arm64/lea.dll": {
       "bytes": 330752,
-      "sha256": "b2ebe6dac6f5d77bec51e0f0688aa8d640c78c60d158c15d2a63d356a7ad465f"
+      "sha256": "1083b89a4efb9eaef5847ac646a584721f93142e9a87491e0ae0c3058276ebe7"
     },
     "windows-arm64/provider_smoke.exe": {
       "bytes": 144384,
-      "sha256": "d2fc7a87982152bfd229e6f2f02043a75172b7146c0f4437ad81aa5297c787de"
+      "sha256": "e8afb6f69b37f2d20a387240dab938e52e656ce03e4818d092bd6f80a0cdea93"
     }
   }
 }
