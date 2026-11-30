@@ -141,21 +141,21 @@
     {
       "name": "Microsoft Visual C++ static runtime (ARM64 build)",
       "version": "14.44.35207",
-      "license": "LicenseRef-Microsoft-Visual-Studio-Enterprise-2022",
-      "license_name": "Microsoft Visual Studio Enterprise 2022 Software License Terms",
-      "source_url": "https://visualstudio.microsoft.com/license-terms/vs2022-ga-proenterprise/",
-      "revision": "vs2022-ga-proenterprise",
-      "terms_url": "https://visualstudio.microsoft.com/wp-content/uploads/2021/11/Visual-Studio-2022-Enterprise-Professional-License-EN.docx",
-      "redistribution_url": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/redistribution",
+      "license": "LicenseRef-Microsoft-Visual-Studio-Enterprise-2026",
+      "license_name": "Microsoft Visual Studio Enterprise 2026 Software License Terms",
+      "source_url": "https://visualstudio.microsoft.com/license-terms/vs2026-ga-pro-enterprise/",
+      "revision": "vs2026-ga-pro-enterprise",
+      "terms_url": "https://visualstudio.microsoft.com/wp-content/uploads/2025/10/Visual_Studio_2026-License-Enterprise_Professional_ENU.docx",
+      "redistribution_url": "https://learn.microsoft.com/en-us/visualstudio/releases/2026/redistribution",
       "crt_documentation_url": "https://learn.microsoft.com/en-us/cpp/c-runtime-library/crt-library-features?view=msvc-170",
       "build_toolchain": {
         "name": "Microsoft Visual C++ v143",
         "github_runner": "windows-11-arm",
-        "github_runner_image_version": "20260719.114.1",
+        "github_runner_image_version": "20261123.225.2",
         "visual_studio_edition": "Enterprise",
-        "visual_studio_version": "17.14.36",
+        "visual_studio_version": "18.12.12412.261",
         "vctools_version": "14.44.35207",
-        "compiler_version": "19.44.35228.0",
+        "compiler_version": "19.44.35230.0",
         "linker_version": "14.44",
         "windows_sdk_version": "10.0.26100.0",
         "runtime_linkage": "/MT (static)"
@@ -179,9 +179,9 @@
       ],
       "files": [
         {
-          "path": "microsoft/Visual-Studio-2022-Enterprise-Professional-License-EN.docx",
-          "sha256": "9c0cd52b20db9d081854c75bd1b50c75514b8f8cb09c8cad15e89d90b97b5bf3",
-          "source_url": "https://visualstudio.microsoft.com/wp-content/uploads/2021/11/Visual-Studio-2022-Enterprise-Professional-License-EN.docx"
+          "path": "microsoft/Visual_Studio_2026-License-Enterprise_Professional_ENU.docx",
+          "sha256": "dd2ab92a7c2bb90dd509e16572707a34b13bc0bc09b9199d115f25594ac39053",
+          "source_url": "https://visualstudio.microsoft.com/wp-content/uploads/2025/10/Visual_Studio_2026-License-Enterprise_Professional_ENU.docx"
         }
       ]
     }
