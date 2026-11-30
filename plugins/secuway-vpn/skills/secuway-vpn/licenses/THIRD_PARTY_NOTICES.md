@@ -22,9 +22,10 @@ The AMD64 provider was produced by the pinned Debian 12 builder using the
 Debian `gcc-mingw-w64` 12.2.0 package family
 (`12.2.0-14+deb12u1+25.2+b1`) and MinGW-w64 `10.0.0-3`. The ARM64 assets
 were produced natively on GitHub's `windows-11-arm` image
-`20260719.114.1` using Visual Studio 2022 Enterprise `17.14.36`,
-VCTools `14.44.35207`, MSVC `19.44.35228.0`, linker `14.44`, and Windows
-SDK `10.0.26100.0`. Their Microsoft runtimes are statically linked with
+`20261123.225.2` (Windows 11 Arm64 with Visual Studio 2026) using
+Visual Studio 2026 Enterprise `18.12.12412.261` with its side-by-side MSVC
+v143 build tools: VCTools `14.44.35207`, MSVC `19.44.35230.0`, linker
+`14.44`, and Windows SDK `10.0.26100.0`. Their Microsoft runtimes are statically linked with
 `/MT`; they do not embed LLVM or MinGW-w64 runtime code and do not require
 Visual C++ runtime DLLs beside the assets.
 
@@ -42,11 +43,11 @@ Visual C++ runtime DLLs beside the assets.
   code.
 - `mingw-w64/amd64-COPYING.MinGW-w64-runtime.txt`: the exact upstream
   runtime notice corresponding to the AMD64 provider build.
-- `microsoft/Visual-Studio-2022-Enterprise-Professional-License-EN.docx`:
-  the unmodified Microsoft Visual Studio 2022 Enterprise/Professional
+- `microsoft/Visual_Studio_2026-License-Enterprise_Professional_ENU.docx`:
+  the unmodified Microsoft Visual Studio 2026 Enterprise/Professional
   Software License Terms obtained from Microsoft's Visual Studio License
   Directory. Microsoft documents `/MT` as statically linking the CRT and
-  publishes the applicable Visual Studio 2022 distributable-code list
+  publishes the applicable Visual Studio 2026 distributable-code list
   separately; both official documentation URLs are pinned in
   `manifest.json`.
 
